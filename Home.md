@@ -31,12 +31,15 @@ Tab 3 Format
 # Tasking 
 
 ## Basic Principles
-Defined through the a web-based virtual "pin up" board
+Defined through the a web-based virtual "pin up" board  
+
 [pic of trello image I made] 
 
 Every task we need to complete
-...Starts its life as a Trello Card
-...Maps to a Task # (Reqs Reference Excel Sheet)
+...Starts its life as a Trello Card  
+  
+...Maps to a Task # (Reqs Reference Excel Sheet)  
+
 ...Implicitly, maps to a Requirements # (Reqs Reference Excel Sheet)
 
 Where,

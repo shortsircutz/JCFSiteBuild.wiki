@@ -43,7 +43,7 @@ Are tracked through a version controlled excel file - **Product Quality Matrix**
 Req # | User Story | Req Summary | Req Description | Test Suite #
 
 **Tab 2 Format**    
-Req # & Summary | Est. Completion | Task # | Task Domain | Task Summary | Task Description | Test Case #(s)
+Req # | ECD | Est. Completion | Task # | Task Domain | Task Summary | Task Description | Test Case #(s)
 
 **Tab 3 Format**    
 [image of the critical path example]

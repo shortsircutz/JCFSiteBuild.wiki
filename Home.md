@@ -50,7 +50,7 @@ Req # & Summary | Est. Completion | Task # | Task Domain | Task Summary | Task D
 
 ## Tasking 
 
-### Basic Principles
+#### Basic Principles
 Defined through a web-based virtual "pin up" board called **Trello!**
 
 [pic of trello image I made] 
@@ -71,7 +71,7 @@ each task transitions through the following stages:
 * **Waiting for Review**: Tasks that are completed and need review
 * **Completed**: Tasks that passed review
 
-### A story  
+#### A story  
 ... Project manager reviews your weekly hours  
 ... Project manager assigns tasks from the `Backlog` based on hours  
 ... Project manager marks the `Assigned` card with the assignee's name  
@@ -84,7 +84,7 @@ each task transitions through the following stages:
 
 ***Note**: if no additional task assigned, either ask PM or pull a relevant task from the backlog*
 
-## Trello Features Usage
+#### Trello Features Usage
 * **Labels**:   
 > `Red` = Task Past Due   
 > `Purple` = Assignee Needs Help (must leave comment)  
@@ -97,13 +97,13 @@ each task transitions through the following stages:
 
 ## Review
 
-### Process: 
+#### Process: 
 ... Look for your Team Member Designation in the Reviewer 1 column of the Reviewer Mapping Table  
 ...
 
-### Best Practices
+#### Best Practices
 
-### Reviewer Mapping 
+#### Reviewer Mapping 
 
 Assignee | Reviewer 1 | Reviewer 2 | Team Member
 ---------| -----------| ---------- | -----------
@@ -138,8 +138,8 @@ And, the status of the test is tracked through the following colors:
 * `Green`: Passed, no issues found when checking each VP
 * `Yellow`: Ready, test not yet run
 
-### Bugs
+#### Bugs
 [IN PROGRESS] 
 
-### Test Process
+#### Test Process
 [IN PROGRESS] 

@@ -11,14 +11,17 @@ This project will incorporate...
 > 15-30mins customer tagup: *"How does the customer's think we're doing?"*  
 
 * 2 Week Sprint Cycles  
+> Tasking happens on a weekly basis 
 
 * Std 'Work In Progress' (WIP) Board Workflow:   
 > Backlog >> Assigned >> In Progress >> Awaiting Review >> Complete
 
+
 Manifesto: http://agilemanifesto.org/principles.html 
 
 ## Requirements 
-Are tracked through a version controlled excel file. This excel file will have the following 3 tabs:  
+Are tracked through a version controlled excel file. This excel file will have the following 3 tabs:
+  
 1. Requirements 
 2. Requirements to Tasking Map
 3. Task Critical Path 
@@ -65,14 +68,15 @@ each task transitions through the following stages:
 ... Team member moves onto next task (if no additional assigned, either ask PM or pull relevant from backlog)  
 
 ## Trello Features Usage
-1. Labels:   
+* Labels:   
 > Red = Task Past Due 
 > Purple = Assignee Needs Help (must leave comment)
 > Gray = Item reviewed and there are recommended changes (see review section)
 > Green = Assignee has finished recommended changes and wants a second review (see review section)
-2. Checklists: Review Findings + Task Sub-components  
-3. Assignee: Everyone has a unique letter, look for your tasks by yours  
-4. Link/Attachments: Add a link to item in shared repository or   
+
+* Checklists: Review Findings + Task Sub-components  
+* Assignee: Everyone has a unique letter, look for your tasks by yours  
+* Link/Attachments: Add a link to item in shared repository or   
 
 ## Review
 

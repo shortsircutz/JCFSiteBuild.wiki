@@ -6,13 +6,13 @@ At this time all information on the wiki is included on this initial page. :reli
 ## AGILE 
 This project will incorporate...
 
-Bi-weekly meetings:   
+* Bi-weekly meetings:   
 > 15min retrospective: *"How do we think we're doing?"*  
 > 15-30mins customer tagup: *"How does the customer's think we're doing?"*  
 
-2 Week Sprint Cycles  
+* 2 Week Sprint Cycles  
 
-Std 'Work In Progress' (WIP) Board Workflow:   
+* Std 'Work In Progress' (WIP) Board Workflow:   
 > Backlog >> Assigned >> In Progress >> Awaiting Review >> Complete
 
 Manifesto: http://agilemanifesto.org/principles.html 

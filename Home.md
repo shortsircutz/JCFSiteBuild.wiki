@@ -56,7 +56,7 @@ Defined through a web-based virtual "pin up" board called [Trello!](https://trel
 
 ![alt text][trello]
 
-[trello]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/how_to_task_remotely.PNG
+[trello]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/how_to_task_remotely.PNG "Site Image"
 
 Every task we need to complete    
 > ...Starts its life as a Trello Card    
@@ -89,7 +89,7 @@ each task transitions through the following stages:
 
 ![alt text][usage]
 
-[usage]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/trello_feature_explanation.png 
+[usage]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/trello_feature_explanation.png "Site Image"
 
 #### Trello Features Usage
 * **Labels**:   
@@ -114,7 +114,7 @@ each task transitions through the following stages:
 
 ![alt text][review]
 
-[review]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/review_example.PNG
+[review]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/review_example.PNG "Site Image"
 
 #### Reviewer Mapping 
 

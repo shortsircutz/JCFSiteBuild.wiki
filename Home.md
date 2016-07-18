@@ -10,7 +10,7 @@ The project roles and how the tasking/testing is divided into *"domains"*
 **PM** = Project Manager,  
 **GD** = Graphic Designer  
 
-Other
+Other  
 **Requirements**: Define what the customer wants the product to do or to contain  
 **Retrospective**: A meeting to recap what did or did not go well over the last sprint  
 **Tagup**: A 15min meeting to which answers the following 3 questions (1) What did I do? (2) What do I plan on doing? (3) What do I need help with?   

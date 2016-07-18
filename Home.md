@@ -54,9 +54,7 @@ Req # | ECD | Est. Completion | Task # | Task Domain | Task Summary | Task Descr
 #### Basic Principles
 Defined through a web-based virtual "pin up" board called [Trello!](https://trello.com)
 
-![alt text][trello]
-
-[trello]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/how_to_task_remotely.PNG "Site Image"
+[Site Image](https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/how_to_task_remotely.PNG)
 
 Every task we need to complete    
 > ...Starts its life as a Trello Card    
@@ -87,9 +85,7 @@ each task transitions through the following stages:
 
 ***Note**: if no additional task assigned, either ask PM or pull a relevant task from the backlog*
 
-![alt text][usage]
-
-[usage]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/trello_feature_explanation.png "Site Image"
+[Site Image](https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/trello_feature_explanation.png)
 
 #### Trello Features Usage
 * **Labels**:   
@@ -112,9 +108,7 @@ each task transitions through the following stages:
 
 #### Best Practices
 
-![alt text][review]
-
-[review]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/review_example.PNG "Site Image"
+[Site Image](https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/review_example.PNG)
 
 #### Reviewer Mapping 
 

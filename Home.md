@@ -10,12 +10,13 @@ The project roles and how the tasking/testing is divided into *"domains"*
 **PM** = Project Manager,  
 **GD** = Graphic Designer  
 
-Requirements
-Retrospective
-Tagup
-Version Control
-Test Suite
-Test Case
+Other
+**Requirements**: Define what the customer wants the product to do or to contain  
+**Retrospective**: A meeting to recap what did or did not go well over the last sprint  
+**Tagup**: A 15min meeting to which answers the following 3 questions (1) What did I do? (2) What do I plan on doing? (3) What do I need help with?   
+**Version Control**: software designed to maintain the history of changes to a file, allowing ability to revert to previous revisions  
+**Test Suite**: A logical grouping of test cases   
+**Test Case**: A single, stand-alone instance of a "test"  
 
 ## AGILE 
 This project will incorporate...
@@ -28,12 +29,12 @@ This project will incorporate...
 > Tasking happens on a weekly basis 
 
 * A standard 'Work In Progress' (WIP) Board Workflow:   
-> Tasks from from -> to: Backlog -> Assigned -> In Progress -> Awaiting Review -> Complete  
+> Tasks from Backlog -> Assigned -> In Progress -> Awaiting Review -> Complete  
 
 Manifesto: http://agilemanifesto.org/principles.html 
 
 ## Requirements 
-Are tracked through a version controlled excel file - **Product Quality Matrix**. This excel file will have the following 3 tabs:
+Are tracked through a version controlled excel file - [Product Quality Matrix](https://docs.google.com/spreadsheets/d/1rY9Aj63TqRNXvonO3I-tLNMu9ZukTQHzyir2o1Jcjjc/edit?usp=sharing "Google Sheet"). This excel file will have the following 3 tabs:
   
 1. Initial Requirements 
 2. Requirements to Tasking to Test Map
@@ -51,9 +52,11 @@ Req # | ECD | Est. Completion | Task # | Task Domain | Task Summary | Task Descr
 ## Tasking 
 
 #### Basic Principles
-Defined through a web-based virtual "pin up" board called **Trello!**
+Defined through a web-based virtual "pin up" board called [Trello!](https://trello.com)
 
-[pic of trello image I made] 
+![alt text][trello]
+
+[trello]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/how_to_task_remotely.PNG
 
 Every task we need to complete    
 > ...Starts its life as a Trello Card    
@@ -84,6 +87,10 @@ each task transitions through the following stages:
 
 ***Note**: if no additional task assigned, either ask PM or pull a relevant task from the backlog*
 
+![alt text][usage]
+
+[usage]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/trello_feature_explanation.png 
+
 #### Trello Features Usage
 * **Labels**:   
 > `Red` = Task Past Due   
@@ -98,10 +105,16 @@ each task transitions through the following stages:
 ## Review
 
 #### Process: 
-... Look for your Team Member Designation in the Reviewer 1 column of the Reviewer Mapping Table  
-...
+... Look for your Team Member Designation in the Reviewer 1 column of the Reviewer Mapping Table   
+... Look for work items completed by the teammate you are assigned to review   
+... Review these work items using the best practices listed below    
+... Mark the item gray if it needs any rework or green if it's good to go  
 
 #### Best Practices
+
+![alt text][review]
+
+[review]: https://github.com/shortsircutz/JCFSiteBuild/tree/master/Images/review_example.PNG
 
 #### Reviewer Mapping 
 
@@ -115,13 +128,15 @@ GD 1 | GD 2 | PM | **GD1** = TBD
 GD 2 | GD 1 | PM | **GD2** = TBD
 
 ## Testing 
-Is also tracked through a version controlled excel file - **Test Matrix** 
+Is also tracked through a version controlled excel file - [Test Matrix] (https://docs.google.com/spreadsheets/d/1UDKqwcJKeKY8Hjk5fJghStAvtB963eJllWps8_K8k_I/edit?usp=sharing "Google Sheet") 
+
+[image of test matrix] 
 
 Here's how the sheet is organized:
-> The Test Matrix is divided by 1 sheet per domain: Writing, Graphics/Design, and Technical (3 total sheets) 
-> The Top row in each tab contains the name of the Test Suite, e.g., "About Box" or "Browser Compatibility"
-> The Column of each Test Suite contains the Test Suite's Test Cases
-> Each Test Case has a Test # + Test Summary on one row and a Test Description on the row below it
+> The Test Matrix is divided by 1 sheet per domain: Writing, Graphics/Design, and Technical (3 total sheets)   
+> The Top row in each tab contains the name of the Test Suite, e.g., "About Box" or "Browser Compatibility"  
+> The Column of each Test Suite contains the Test Suite's Test Cases  
+> Each Test Case has a Test # + Test Summary on one row and a Test Description on the row below it  
 
 Here's how each test is defined:
 * **Parent (Test Suite)**: Defined in first row, all tests in suite added to the parent column
